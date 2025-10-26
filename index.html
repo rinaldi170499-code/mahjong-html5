@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Mahjong Game for Early Childhood Learning</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="mascot">🐰</div>
+      <h1>Interactive Mahjong Game</h1>
+      <p class="subtitle">HTML5-Based Learning Tool for Early Childhood Education</p>
+    </div>
+
+    <div class="info-box">
+      <strong>Educational Objectives:</strong> Enhancing visual memory, pattern recognition, and cognitive skills through interactive gameplay
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <div class="stat-label">Current Level</div>
+        <div class="stat-value" id="currentLevel">-</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">Stars Earned</div>
+        <div class="stat-value" id="stars">⭐ 0</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-label">Pairs Matched</div>
+        <div class="stat-value" id="matches">0</div>
+      </div>
+    </div>
+
+    <div class="level-selector" id="levelSelector">
+      <h2>Select Learning Level 🎮</h2>
+      <div class="level-buttons">
+        <button class="level-btn" onclick="startLevel(1)">🎨 Level 1<br>Colors</button>
+        <button class="level-btn" onclick="startLevel(2)">⭐ Level 2<br>Shapes</button>
+        <button class="level-btn" onclick="startLevel(3)">🔤 Level 3<br>Letters & Numbers</button>
+        <button class="level-btn" onclick="startLevel(4)">🐾 Level 4<br>Animals</button>
+        <button class="level-btn" onclick="startLevel(5)">🎉 Level 5<br>Mixed Content</button>
+      </div>
+    </div>
+
+    <div class="game-board" id="gameBoard">
+      <div class="tiles-container" id="tilesContainer"></div>
+      <div class="controls">
+        <button class="btn" onclick="restartLevel()">🔄 Restart Level</button>
+        <button class="btn" onclick="backToMenu()">🏠 Main Menu</button>
+      </div>
+    </div>
+
+    <div class="celebration" id="celebration">
+      <h2>Excellent Work! 🎉</h2>
+      <div class="stars">⭐⭐⭐</div>
+      <p style="font-size: 1.5em; color: #666; margin: 20px 0;">Level Completed Successfully!</p>
+      <button class="btn" onclick="nextLevel()">Next Level →</button>
+      <button class="btn" onclick="backToMenu()">Main Menu</button>
+    </div>
+
+    <div class="praise" id="praise"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
